@@ -1,37 +1,40 @@
 /* src/app/components/nav-bar/nav-bar.component.css */
 
 .navbar {
-    background-color: #282c34;
+    background: linear-gradient(to bottom, #11081f, #050505);
     color: white;
     padding: 1rem 0;
-    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+    border-bottom: 2px solid #8a2be2;
+    box-shadow: 0 5px 25px rgba(138, 43, 226, 0.3);
     position: sticky;
     top: 0;
     z-index: 1000;
 }
 
 .container {
-    max-width: 1200px;
+    max-width: 1400px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 1.5rem;
+    padding: 0 2rem;
 }
 
 .logo {
-    color: white;
+    color: #fff;
     text-decoration: none;
     font-size: 1.8rem;
-    font-weight: bold;
-    display: flex;
-    align-items: center;
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    /* Efecto de pulso en el neón */
+    text-shadow: 0 0 10px rgba(138, 43, 226, 0.8);
+    transition: all 0.3s ease;
 }
 
-.logo-img {
-    height: 40px;
-    margin-right: 15px;
-    filter: invert(100%);
+.logo:hover {
+    transform: scale(1.02);
+    text-shadow: 0 0 20px rgba(138, 43, 226, 1);
 }
 
 .nav-links {
@@ -39,28 +42,46 @@
     margin: 0;
     padding: 0;
     display: flex;
-}
-
-.nav-links li {
-    margin-left: 30px;
+    gap: 20px;
 }
 
 .nav-links a {
-    color: white;
+    color: #d1d1d1;
     text-decoration: none;
-    font-size: 1.1rem;
-    padding: 0.7rem 1.2rem;
-    border-radius: 8px;
-    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    background: rgba(20, 10, 30, 0.6);
+    border: 1px solid #331a5a;
+    box-shadow: 3px 3px 0px #2e144b;
+    transition: all 0.2s ease-in-out;
 }
 
 .nav-links a:hover {
-    background-color: #4a4f57;
-    transform: translateY(-2px);
+    color: #fff;
+    background-color: #1a0a2e;
+    border-color: #8a2be2;
+    transform: translate(-1px, -1px);
+    box-shadow: 5px 5px 0px #8a2be2;
 }
 
 .nav-links a.active {
-    background-color: #6a0dad;
-    font-weight: bold;
-    box-shadow: 0 0 10px rgba(106, 13, 173, 0.5);
+    background: #8a2be2;
+    color: #fff;
+    border-color: #fff;
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.5);
+    transform: translateY(1px);
+}
+
+.login-link {
+    border: 1px solid #8a2be2 !important;
+    color: #8a2be2 !important;
+    font-family: 'Courier New', Courier, monospace; /* Toque de programador */
+}
+
+.login-link:hover {
+    background: #8a2be2 !important;
+    color: #fff !important;
 }

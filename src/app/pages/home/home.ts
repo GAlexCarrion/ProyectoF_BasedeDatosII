@@ -1,13 +1,13 @@
 import { Component } from '@angular/core';
-import { CarruselComponent } from '../../components/carrusel/carrusel'; 
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [CarruselComponent], 
+  imports: [], // Eliminamos CarruselComponent
   templateUrl: './home.html',
   styleUrls: ['./home.css']
 })
 export class HomeComponent {
-  welcomeMessage: string = 'Explora nuestra vasta colección de joyas del rock.';
+  title: string = 'COVID-19 DATA ANALYSIS';
+  welcomeMessage: string = 'Exploración avanzada de tendencias globales y métricas críticas mediante agregaciones en MongoDB.';
 }

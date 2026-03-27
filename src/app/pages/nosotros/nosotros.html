@@ -1,25 +1,39 @@
 <div class="nosotros-container">
   <div class="nosotros-card">
-    <h1 class="nosotros-title">SOBRE NOSOTROS</h1>
-    <div class="nosotros-header-icon">
-      <span class="main-icon">🎵</span> 
+    <h1 class="nosotros-title">📊 Comparativa COVID-19 por País</h1>
+    
+    <div style="text-align: center; margin-bottom: 20px;">
+      <p style="color: #cccccc; font-size: 1rem;">
+        Evolución de casos confirmados por pais.
+      </p>
     </div>
-    <p class="nosotros-description">
-      Somos una tienda apasionada por el rock clásico. Nuestro objetivo es ofrecer a los amantes de la música,
-      discos de vinilo, CDs y merchandising de excelente calidad que celebren la historia del rock.
-      Nos dedicamos a curar una colección que evoca nostalgia y la energía pura del rock.
-    </p>
-    <div class="features-grid">
-      <div class="feature-item">
-        <span class="feature-icon">🎧</span> <p>Amplia Colección</p>
-      </div>
-      <div class="feature-item">
-        <span class="feature-icon">🎸</span> <p>Calidad de Sonido</p>
-      </div>
-      <div class="feature-item">
-        <span class="feature-icon">🚀</span> <p>Envíos Rápidos</p>
+
+    <div class="filtro-izquierda">
+      <label for="paisInput">Ingrese el país:</label>
+      <input 
+        id="paisInput"
+        type="text" 
+        [(ngModel)]="paisBusqueda"
+        (keyup.enter)="actualizarDashboard()"
+        placeholder="Ej: Ecuador, Colombia, Brazil, US..."
+        class="pais-input">
+      <button (click)="actualizarDashboard()" class="btn-filtrar">
+        Filtrar
+      </button>
+    </div>
+
+    <div class="iframe-container">
+      <iframe
+        *ngIf="urlChart"
+        [src]="urlChart"
+        class="chart-iframe"
+        frameborder="0">
+      </iframe>
+      <div *ngIf="!urlChart" style="padding: 50px; text-align: center; color: #888;">
+        Cargando gráfico...
       </div>
     </div>
-    <button class="contact-button">¡Contáctanos para más Rock!</button>
+
+    
   </div>
 </div>

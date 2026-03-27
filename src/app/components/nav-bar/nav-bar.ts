@@ -9,5 +9,5 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   styleUrl: './nav-bar.css'
 })
 export class NavBarComponent {
-
+  // Lógica de navegación preparada para Base de Datos 2
 }

@@ -1,134 +1,196 @@
 /* src/app/pages/nosotros/nosotros.component.css */
 
 .nosotros-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: calc(100vh - 80px);
-    background: linear-gradient(to bottom, #2c2c2c, #1a1a1a);
-    padding: 30px;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: calc(100vh - 80px);
+  background: #f5f5f7;
+  padding: 40px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
 .nosotros-card {
-    background-color: #383838;
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-    padding: 40px;
-    max-width: 800px;
-    width: 100%;
-    text-align: center;
-    color: #f0f0f0;
-    border: 1px solid #4a4a4a;
-    animation: fadeIn 1s ease-out;
-}
-
-@keyframes fadeIn {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+  max-width: 1300px;
+  width: 100%;
+  transition: all 0.3s ease;
 }
 
 .nosotros-title {
-    font-size: 2.8em;
-    color: #e0e0e0;
-    margin-bottom: 25px;
-    text-transform: uppercase;
-    letter-spacing: 2.5px;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 15px;
+  text-align: center;
+  letter-spacing: -0.3px;
 }
 
-.nosotros-header-icon .main-icon {
-    font-size: 4em;
-    margin-bottom: 20px;
-    display: block;
-    color: #ff8c00;
-    text-shadow: 0 0 10px rgba(255, 140, 0, 0.5);
+.nosotros-subtitle {
+  text-align: center;
+  color: #6c757d;
+  font-size: 1rem;
+  margin-bottom: 30px;
+  font-weight: 400;
 }
 
-.nosotros-description {
-    font-size: 1.2em;
-    line-height: 1.6;
-    color: #cccccc;
-    margin-bottom: 40px;
-    max-width: 600px;
-    margin-left: auto;
-    margin-right: auto;
+/* Filtro alineado a la izquierda - estilo profesional */
+.filtro-izquierda {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e9ecef;
+  flex-wrap: wrap;
 }
 
+.filtro-izquierda label {
+  color: #495057;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.pais-input {
+  background: white;
+  color: #1a1a2e;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+  font-size: 14px;
+  outline: none;
+  width: 220px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.pais-input:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+.pais-input::placeholder {
+  color: #adb5bd;
+  font-size: 13px;
+}
+
+.btn-filtrar {
+  background: #8b5cf6;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.btn-filtrar:hover {
+  background: #7c3aed;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+/* Contenedor del iframe */
+.iframe-container {
+  width: 100%;
+  height: 65vh;
+  min-height: 500px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e9ecef;
+  margin-top: 10px;
+  margin-bottom: 40px;
+}
+
+.chart-iframe {
+  background: white;
+  border: none;
+  width: 100%;
+  height: 100%;
+}
+
+/* Features grid - estilo profesional */
 .features-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 30px;
-    margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e9ecef;
 }
 
 .feature-item {
-    background-color: #444444;
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
-    border: 1px solid #555555;
+  background: #f8f9fa;
+  padding: 25px 20px;
+  border-radius: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid #e9ecef;
 }
 
 .feature-item:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
-    background-color: #555555;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  border-color: #8b5cf6;
 }
 
 .feature-icon {
-    font-size: 2.8em;
-    margin-bottom: 15px;
-    display: block;
-    color: #ff8c00;
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+  display: block;
+  color: #8b5cf6;
 }
 
 .feature-item p {
-    font-size: 1.1em;
-    font-weight: bold;
-    color: #f0f0f0;
-    margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #495057;
+  margin: 0;
 }
 
-.contact-button {
-    background-color: #ff6600;
-    color: white;
-    border: none;
-    padding: 15px 35px;
-    border-radius: 8px;
-    font-size: 1.2em;
-    cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
-    box-shadow: 0 5px 15px rgba(255, 102, 0, 0.4);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-weight: bold;
-}
-
-.contact-button:hover {
-    background-color: #e65c00;
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(255, 102, 0, 0.6);
-}
-
-.contact-button:active {
-    transform: translateY(0);
-    box-shadow: 0 2px 5px rgba(255, 102, 0, 0.3);
-}
-
+/* Responsive */
 @media (max-width: 768px) {
-    .nosotros-card {
-        padding: 30px;
-    }
-    .nosotros-title {
-        font-size: 2.2em;
-    }
-    .nosotros-description {
-        font-size: 1em;
-    }
-    .features-grid {
-        grid-template-columns: 1fr;
-    }
+  .nosotros-container {
+    padding: 20px;
+  }
+  
+  .nosotros-card {
+    padding: 24px;
+  }
+  
+  .nosotros-title {
+    font-size: 1.4rem;
+  }
+  
+  .filtro-izquierda {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .pais-input {
+    width: 100%;
+  }
+  
+  .btn-filtrar {
+    width: 100%;
+  }
+  
+  .iframe-container {
+    height: 50vh;
+    min-height: 400px;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
 }

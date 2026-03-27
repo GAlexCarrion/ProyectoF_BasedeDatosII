@@ -12,7 +12,7 @@ export const routes: Routes = [
     { path: 'home', component: HomeComponent },
     { path: 'nosotros', component: Nosotros }, 
     { path: 'productos', component: Productos }, 
-    { path: 'registro', component: RegistroComponent },
+    { path: 'registro', component: RegistroComponent},
     { path: 'iniciar-sesion', component: IniciarSesionComponent }, 
 
 

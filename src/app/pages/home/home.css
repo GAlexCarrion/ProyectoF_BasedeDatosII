@@ -1,76 +1,70 @@
+/* Contenedor principal con fondo de textura industrial */
 .home-container {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 40px 20px;
-  background: linear-gradient(to bottom, #1a1a1a, #0a0a0a);
-  min-height: calc(100vh - 80px);
-  font-family: 'Arial Black', Gadget, sans-serif;
+  padding: 60px 20px;
+  background: radial-gradient(circle at center, #1a0b2e 0%, #050505 100%);
+  min-height: 100vh;
+  perspective: 1000px;
 }
 
+/* Tarjeta de bienvenida con estilo 3D y Glassmorphism */
 .welcome-card {
   text-align: center;
-  margin: 0 auto 40px auto;
-  padding: 40px 50px;
-  background-color: #2c2c2c;
-  border-radius: 10px;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
-  max-width: 700px;
+  margin-top: 40px;
+  padding: 60px;
+  background: linear-gradient(145deg, #160a25, #0a0a0a);
+  border-radius: 20px;
+  /* Sombra Neomórfica 3D con tono morado */
+  box-shadow: 20px 20px 60px #000000, 
+              -5px -5px 30px #21103d,
+              inset 0 0 15px rgba(138, 43, 226, 0.2); 
+  max-width: 900px;
   width: 100%;
-  color: #eee;
-  border: 1px solid #444;
-  animation: fadeInScale 1s ease-out;
+  color: #fff;
+  border: 1px solid #331a4d;
+  transform: rotateX(5deg);
+  transition: transform 0.5s ease;
 }
 
-@keyframes fadeInScale {
-    from { opacity: 0; transform: scale(0.95); }
-    to { opacity: 1; transform: scale(1); }
+.welcome-card:hover {
+  transform: rotateX(0deg) translateY(-10px);
 }
 
+/* Texto estilo Cyber-Tech */
 .welcome-card h1 {
-  color: #e0e0e0;
-  font-size: 3.5rem;
+  color: #fff;
+  font-size: 3.8rem;
   margin-bottom: 20px;
-  font-family: 'Arial Black', Gadget, sans-serif;
+  font-family: 'Impact', 'Arial Black', sans-serif;
   text-transform: uppercase;
-  letter-spacing: 4px;
-  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+  letter-spacing: 5px;
+  /* Efecto de degradado metálico/neón */
+  background: linear-gradient(to bottom, #fff 20%, #8a2be2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 10px rgba(138, 43, 226, 0.5));
 }
 
 .welcome-card p {
-  color: #bbb;
-  font-size: 1.4rem;
+  color: #b0b0b0;
+  font-size: 1.3rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
-  max-width: 500px;
-  margin: 0 auto 20px auto;
+  letter-spacing: 1px;
 }
 
-app-carrusel {
-    display: block;
-    width: 100%;
-    max-width: 600px;
-    margin: 40px auto;
-}
-
-.carrusel-container {
-    border: 3px solid #6a0dad;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
-    border-radius: 10px;
-    background-color: #333;
-}
-
-.carousel-button {
-    background-color: #ff4500;
-    color: white;
-    border: 1px solid #8B0000;
-    border-radius: 5px;
-    padding: 10px 20px;
-    font-weight: bold;
-    text-transform: uppercase;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-}
-
-.carousel-button:hover {
-    background-color: #cc3700;
-    transform: translateY(-2px);
+/* Contenedor de "Estado del Sistema" o Resumen */
+.data-badge {
+  margin-top: 30px;
+  padding: 10px 25px;
+  background: rgba(138, 43, 226, 0.1);
+  border: 1px border-solid #8a2be2;
+  border-radius: 50px;
+  color: #a855f7;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: inline-block;
+  font-size: 0.9rem;
 }
